@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42178507": {
-      "title": "Cost-effectiveness of finerenone in heart failure with mildly reduced or preserved ejection fraction - Insights from FINEARTS-HF.",
-      "reported_at": "2026-05-25T23:06:39.471249"
-    },
-    "42132160": {
-      "title": "Association of Edoxaban Pharmacokinetics With Bleeding in Older Patients With Atrial Fibrillation Treated With Low-Dose Edoxaban: A Post Hoc Analysis of a Randomized Controlled Trial.",
-      "reported_at": "2026-05-25T23:06:39.471249"
-    },
-    "42159539": {
-      "title": "Vagal Nerve Stimulation in Patients With Heart Failure and Reduced Ejection Fraction: The ANTHEM-HFrEF Trial.",
-      "reported_at": "2026-05-25T23:06:39.471249"
-    },
-    "42089166": {
-      "title": "Effectiveness of an Intervention to Improve Guideline-Directed Medications for Patients With Acute Heart Failure: A Randomized Clinical Trial.",
-      "reported_at": "2026-05-25T23:06:39.471249"
-    },
-    "41288359": {
-      "title": "Women with chronic coronary artery disease: long-term outcomes after percutaneous coronary intervention vs coronary artery bypass grafting.",
-      "reported_at": "2026-05-25T23:06:39.471249"
-    },
     "42186803": {
       "title": "Pulsed Field Ablation Versus Sham to Treat Atrial Fibrillation: The PFA-SHAM Randomized Clinical Trial.",
       "reported_at": "2026-05-26T23:13:07.022581"
@@ -3459,6 +3439,26 @@
     "43035226": {
       "title": "PREGNANCY OUTCOMES IN A CONTEMPORARY COHORT OF WOMEN WITH REPAIRED TETRALOGY OF FALLOT.",
       "reported_at": "2026-11-21T03:00:36.626068"
+    },
+    "43051345": {
+      "title": "Artificial Intelligence and Cardiovascular Disease Prevention: Newton's Second Law Readdressed with a Cautionary Note.",
+      "reported_at": "2026-11-22T01:57:32.026492"
+    },
+    "43057604": {
+      "title": "Eximer Laser Coronary Atherectomy in the Current era of Complex Percutenoues Coronary Intervention: New Insights from the ACCELERATE (eAst siCily exCimEr LasER ATherEctomy) Registry.",
+      "reported_at": "2026-11-22T01:57:32.026492"
+    },
+    "43035096": {
+      "title": "Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial.",
+      "reported_at": "2026-11-22T01:57:32.026492"
+    },
+    "43035098": {
+      "title": "Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity: The GEMINI-1 Randomized Clinical Trial.",
+      "reported_at": "2026-11-22T01:57:32.026492"
+    },
+    "43018045": {
+      "title": "Age-Related Differences in Physical Activity for Primary Prevention of Coronary Heart Disease: Insights From Wearable Accelerometers.",
+      "reported_at": "2026-11-22T01:57:32.026492"
     }
   }
 }
