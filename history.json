@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42186803": {
-      "title": "Pulsed Field Ablation Versus Sham to Treat Atrial Fibrillation: The PFA-SHAM Randomized Clinical Trial.",
-      "reported_at": "2026-05-26T23:13:07.022581"
-    },
-    "42162774": {
-      "title": "Cost-Effectiveness of Catheter Ablation in End-Stage Heart Failure with Atrial Fibrillation: Insights from CASTLE-HTx.",
-      "reported_at": "2026-05-26T23:13:07.022581"
-    },
-    "42132197": {
-      "title": "Primary Results of the SALAMANDER Registry: A Multicenter Observational Cohort Study.",
-      "reported_at": "2026-05-26T23:13:07.022581"
-    },
-    "42089202": {
-      "title": "Age-Dependent Association between Heart Failure and Stroke Risk in Atrial Fibrillation: A Nationwide Cohort Study.",
-      "reported_at": "2026-05-26T23:13:07.022581"
-    },
-    "42178147": {
-      "title": "Endurance exercise remodels pulmonary vein sleeve myocytes and promotes a proarrhythmic atrial substrate.",
-      "reported_at": "2026-05-26T23:13:07.022581"
-    },
     "42191319": {
       "title": "Characteristics of Coronary Intra- or Extramedial Hematomas Causing Emergent Return to Catheterization Laboratory After Percutaneous Coronary Intervention.",
       "reported_at": "2026-05-27T23:19:47.003653"
@@ -3459,6 +3439,26 @@
     "43018045": {
       "title": "Age-Related Differences in Physical Activity for Primary Prevention of Coronary Heart Disease: Insights From Wearable Accelerometers.",
       "reported_at": "2026-11-22T01:57:32.026492"
+    },
+    "43038431": {
+      "title": "Transapical Beating-Heart Septal Myectomy for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy: Initial Clinical Experience.",
+      "reported_at": "2026-11-23T02:21:19.926630"
+    },
+    "43057603": {
+      "title": "Timing of Coronary Angiography After Successful Fibrinolysis and Clinical Outcomes in ST-Segment Elevation Myocardial Infarction Patients.",
+      "reported_at": "2026-11-23T02:21:19.926630"
+    },
+    "43067369": {
+      "title": "Age-Dependent Prognostic Significance of Anemia After Acute Coronary Syndromes.",
+      "reported_at": "2026-11-23T02:21:19.926630"
+    },
+    "43066609": {
+      "title": "Environmental noise and cardiometabolic health: a transatlantic perspective.",
+      "reported_at": "2026-11-23T02:21:19.926630"
+    },
+    "43039209": {
+      "title": "Beyond the Guidelines: Successful CRT-D Rescue in Patients Unable to Tolerate Guideline-Directed Medical Therapy.",
+      "reported_at": "2026-11-23T02:21:19.926630"
     }
   }
 }
