@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42191319": {
-      "title": "Characteristics of Coronary Intra- or Extramedial Hematomas Causing Emergent Return to Catheterization Laboratory After Percutaneous Coronary Intervention.",
-      "reported_at": "2026-05-27T23:19:47.003653"
-    },
-    "42177636": {
-      "title": "Lipoprotein(a) and residual cardiovascular risks in Japanese patients with coronary artery disease who achieve guideline-recommended low-density lipoprotein cholesterol goals.",
-      "reported_at": "2026-05-27T23:19:47.003653"
-    },
-    "42191321": {
-      "title": "Oral Anticoagulation With or Without Antiplatelet Therapy in Chronic Coronary Syndrome: A Meta-Analysis of Randomized Trials.",
-      "reported_at": "2026-05-27T23:19:47.003653"
-    },
-    "42191313": {
-      "title": "Impact of Coronary Artery Disease and Revascularization on Outcomes After Transcatheter Tricuspid Edge-to-Edge Repair.",
-      "reported_at": "2026-05-27T23:19:47.003653"
-    },
-    "42191316": {
-      "title": "Coronary Stenosis Location, Revascularization Strategy, and Sudden Cardiac Death in Chronic and Acute Coronary Syndromes.",
-      "reported_at": "2026-05-27T23:19:47.003653"
-    },
     "42209206": {
       "title": "Premature ventricular contractions burden and long-term ventricular remodelling in patients without structural heart disease.",
       "reported_at": "2026-05-29T23:16:07.214122"
@@ -3459,6 +3439,26 @@
     "43039209": {
       "title": "Beyond the Guidelines: Successful CRT-D Rescue in Patients Unable to Tolerate Guideline-Directed Medical Therapy.",
       "reported_at": "2026-11-23T02:21:19.926630"
+    },
+    "43069046": {
+      "title": "Neuroimaging Profiling of Residual Ischemic Risk in Patients With Atrial Fibrillation and Acute Ischemic Stroke.",
+      "reported_at": "2026-11-24T05:47:05.772493"
+    },
+    "43055715": {
+      "title": "Discontinuation of Anticoagulation in Patients at Relatively High Risk of Stroke After Successful Catheter Ablation for Atrial Fibrillation: A Nationwide Cohort Study.",
+      "reported_at": "2026-11-24T05:47:05.772493"
+    },
+    "43067366": {
+      "title": "The Impact of Preoperative Atrial Fibrillation on Outcomes Following Left Ventricular Assist Device Implantation.",
+      "reported_at": "2026-11-24T05:47:05.772493"
+    },
+    "43069422": {
+      "title": "Characteristic and Outcomes of Patients With ST-Segment-Elevation Myocardial Infarction Who Have Nonsystem Reasons for Delay in Treatment: A Report from the American Heart Association GWTG-CAD Registry.",
+      "reported_at": "2026-11-24T05:47:05.772493"
+    },
+    "43064049": {
+      "title": "Middle Cardiac Vein Mapping with Multielectrode Catheters to Guide Ablation of Scar-Related Ventricular Tachycardia.",
+      "reported_at": "2026-11-24T05:47:05.772493"
     }
   }
 }
