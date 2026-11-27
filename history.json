@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42209208": {
-      "title": "Prognostic value of pulmonary transit time by cardiovascular MRI in heart failure with preserved ejection fraction.",
-      "reported_at": "2026-05-30T23:00:29.207136"
-    },
-    "41949516": {
-      "title": "Opportunistic Cardiovascular Risk Assessment Using Routine Head CT in the Emergency Department.",
-      "reported_at": "2026-05-30T23:00:29.207136"
-    },
-    "40921460": {
-      "title": "Clinical predictors and prognostic impact of left ventricular thrombus recurrence.",
-      "reported_at": "2026-05-30T23:00:29.207136"
-    },
-    "41057251": {
-      "title": "Characterisation and prognostic implications of the 12-lead electrocardiogram in children with RASopathy-associated hypertrophic cardiomyopathy.",
-      "reported_at": "2026-05-30T23:00:29.207136"
-    },
-    "42043369": {
-      "title": "Coronary Microvascular Resistance as a Predictor of the Placebo-Controlled Response to Percutaneous Coronary Intervention: Microvascular-Stratified Analysis of ORBITA.",
-      "reported_at": "2026-05-30T23:00:29.207136"
-    },
     "42178972": {
       "title": "Pulmonary embolism epidemiology: trends, risk factors, comorbidities, and clinical implications.",
       "reported_at": "2026-05-31T23:02:30.475595"
@@ -3479,6 +3459,18 @@
     "43070113": {
       "title": "Dual Pathway Modulation with SGLT2 Inhibitors and Aldosterone Synthase Inhibitors in Cardio-Kidney Disease: Rationale and Trial Design of the EASi Program.",
       "reported_at": "2026-11-26T04:01:57.160057"
+    },
+    "43069031": {
+      "title": "Impact of Guideline-Based Indications on Outcomes in Asymptomatic Patients With Severe Aortic Stenosis: Insights From the AVATAR Trial.",
+      "reported_at": "2026-11-27T03:58:03.721415"
+    },
+    "43083529": {
+      "title": "Beyond Calcium: CT Phenotyping of Fibrocalcific Aortic Stenosis.",
+      "reported_at": "2026-11-27T03:58:03.721415"
+    },
+    "43069417": {
+      "title": "Anatomic-Hemodynamic Discordance in Low-Flow, Low-Gradient Aortic Stenosis: A Clinical Challenge.",
+      "reported_at": "2026-11-27T03:58:03.721415"
     }
   }
 }
