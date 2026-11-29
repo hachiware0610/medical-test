@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42207065": {
-      "title": "Atrial Function by Long Axis Shortening Enhances Risk Stratification Beyond Traditional CMR Markers in Possible Myocarditis.",
-      "reported_at": "2026-06-01T23:29:44.560468"
-    },
-    "42043915": {
-      "title": "Cardiac Resynchronization Therapy: A Review.",
-      "reported_at": "2026-06-01T23:29:44.560468"
-    },
-    "42216490": {
-      "title": "Outpatient worsening heart failure in transthyretin amyloid cardiomyopathy: Findings from ATTRibute-CM.",
-      "reported_at": "2026-06-01T23:29:44.560468"
-    },
-    "42191312": {
-      "title": "Predictors of Procedural and Clinical Outcomes Following Transcatheter Tricuspid Edge-to-Edge Repair: An Expert Overview.",
-      "reported_at": "2026-06-01T23:29:44.560468"
-    },
-    "42212986": {
-      "title": "Outcomes of Patients With Reduced Left Ventricular Function Undergoing Left Atrial Appendage Occlusion.",
-      "reported_at": "2026-06-01T23:29:44.560468"
-    },
     "42200489": {
       "title": "Arrhythmias, dementia risk, and neurodegeneration: a cohort study.",
       "reported_at": "2026-06-02T23:48:20.468978"
@@ -3471,6 +3451,26 @@
     "43067368": {
       "title": "Combining Structure and Performance: The LVEDV/VO₂peak ratio Across Sport Categories in Olympic Athletes.",
       "reported_at": "2026-11-28T03:46:13.949761"
+    },
+    "42777687": {
+      "title": "Semaglutide and cardiovascular risk reduction: a mediation analysis of the SELECT trial.",
+      "reported_at": "2026-11-29T02:53:12.226002"
+    },
+    "43084787": {
+      "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
+      "reported_at": "2026-11-29T02:53:12.226002"
+    },
+    "42663360": {
+      "title": "Cumulative Benefit With Evolocumab in Patients With No Prior Myocardial Infarction or Stroke in the VESALIUS-CV Study.",
+      "reported_at": "2026-11-29T02:53:12.226002"
+    },
+    "43102019": {
+      "title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
+      "reported_at": "2026-11-29T02:53:12.226002"
+    },
+    "43102024": {
+      "title": "Sleep-Wake Transitions Reveal Distinct Sex-, Race-, Age-, and Sleep State-Specific Electrocardiographic Autonomic Dynamics in Community Adults.",
+      "reported_at": "2026-11-29T02:53:12.226002"
     }
   }
 }
