@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41903923": {
-      "title": "Drug-Coated Balloons Versus Drug-Eluting Stents for Side Branch Lesions in Coronary Bifurcations: An Updated Comparative Meta-Analysis.",
-      "reported_at": "2026-06-03T23:46:43.393022"
-    },
-    "41887558": {
-      "title": "Percutaneous Coronary Intervention or Optimal Medical Therapy for Woven Coronary Anomaly (The Multicenter EVOLUTE-WOVEN Study).",
-      "reported_at": "2026-06-03T23:46:43.393022"
-    },
-    "42223115": {
-      "title": "Standard modifiable risk factors among patients undergoing percutaneous coronary intervention: prevalence and impact.",
-      "reported_at": "2026-06-03T23:46:43.393022"
-    },
-    "42233186": {
-      "title": "Impact of Revascularization Completeness on Cardiovascular Outcomes in STEMI With Multivessel Disease.",
-      "reported_at": "2026-06-03T23:46:43.393022"
-    },
-    "42191180": {
-      "title": "Coronary sinus reducer implantation for refractory angina: a national audit of UK practice.",
-      "reported_at": "2026-06-03T23:46:43.393022"
-    },
     "41958382": {
       "title": "Cost-Effectiveness of Prehospital Delay Reduction Versus Primary Stroke Prevention in US Adults With Type 2 Diabetes.",
       "reported_at": "2026-06-04T23:12:06.246383"
@@ -3471,6 +3451,26 @@
     "42663301": {
       "title": "Eplontersen for Transthyretin Amyloid Cardiomyopathy.",
       "reported_at": "2026-11-30T03:11:33.395904"
+    },
+    "42139543": {
+      "title": "Iron deficiency and risk of cardiovascular events in CKD: insights from the ASCEND-ND trial.",
+      "reported_at": "2026-12-01T10:27:41.295149"
+    },
+    "42843498": {
+      "title": "Left Atrial Appendage Closure Versus Oral Anticoagulation in Atrial Fibrillation: An Updated Meta-Analysis of RCTs Using Reconstructed Individual Patient Data.",
+      "reported_at": "2026-12-01T10:27:41.295149"
+    },
+    "43085557": {
+      "title": "Risk of Stroke and Transient Ischemic Attack After Pulsed Field Ablation Compared with Thermal Ablation for Atrial Fibrillation: A Meta-Analysis.",
+      "reported_at": "2026-12-01T10:27:41.295149"
+    },
+    "42448071": {
+      "title": "CAMERA-MRI score to predict left ventricular ejection fraction normalization post-ablation for primary atrial fibrillation-mediated cardiomyopathy: A pooled analysis of two randomized clinical trials.",
+      "reported_at": "2026-12-01T10:27:41.295149"
+    },
+    "42960430": {
+      "title": "ABCD<sup>2</sup> Score and 90-Day Stroke Risk After Transient Neurological Events by Diffusion-Weighted Imaging Positivity: An Analysis of Pooled Data From 3 Studies.",
+      "reported_at": "2026-12-01T10:27:41.295149"
     }
   }
 }
