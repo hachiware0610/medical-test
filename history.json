@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41958382": {
-      "title": "Cost-Effectiveness of Prehospital Delay Reduction Versus Primary Stroke Prevention in US Adults With Type 2 Diabetes.",
-      "reported_at": "2026-06-04T23:12:06.246383"
-    },
-    "42210033": {
-      "title": "A Randomized Trial to Investigate the Effects of Low-Dose Colchicine in Patients with Hypertension: Rationale and Design of the COlchicine and HypERtENsion Trial (COHERENT).",
-      "reported_at": "2026-06-04T23:12:06.246383"
-    },
-    "41884885": {
-      "title": "Artificial Intelligence in Cardiovascular Medicine: Focus on Hypertension.",
-      "reported_at": "2026-06-04T23:12:06.246383"
-    },
-    "41376588": {
-      "title": "Clinical Phenotypes in Hypertension: A Data-Driven Approach to Risk Stratification.",
-      "reported_at": "2026-06-04T23:12:06.246383"
-    },
-    "41805274": {
-      "title": "Epicardial Adipose Tissue, Coronary Plaque Progression, and Major Adverse Cardiovascular Events: A Multicenter Study.",
-      "reported_at": "2026-06-04T23:12:06.246383"
-    },
     "41859815": {
       "title": "Stroke Risk After Bioprosthetic Aortic Valve Replacement in Aortic Stenosis: Systematic Review and Meta-Analysis.",
       "reported_at": "2026-06-05T23:13:12.130579"
@@ -3471,6 +3451,26 @@
     "42960430": {
       "title": "ABCD<sup>2</sup> Score and 90-Day Stroke Risk After Transient Neurological Events by Diffusion-Weighted Imaging Positivity: An Analysis of Pooled Data From 3 Studies.",
       "reported_at": "2026-12-01T10:27:41.295149"
+    },
+    "42666092": {
+      "title": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+      "reported_at": "2026-12-02T17:16:30.443593"
+    },
+    "43096922": {
+      "title": "ST-elevation myocardial infarction in Europe (2022-24): the EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions Programme.",
+      "reported_at": "2026-12-02T17:16:30.443593"
+    },
+    "42976899": {
+      "title": "Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry.",
+      "reported_at": "2026-12-02T17:16:30.443593"
+    },
+    "42822581": {
+      "title": "Drug-Coated Balloon Versus Drug-Eluting Stent in Calcified De Novo Coronary Lesions: Long-Term Outcomes from the SPARTAN Registry.",
+      "reported_at": "2026-12-02T17:16:30.443593"
+    },
+    "42496134": {
+      "title": "Revascularization of coronary artery disease in heart failure: a European Journal of Heart Failure expert consensus statement.",
+      "reported_at": "2026-12-02T17:16:30.443593"
     }
   }
 }
