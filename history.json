@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41859815": {
-      "title": "Stroke Risk After Bioprosthetic Aortic Valve Replacement in Aortic Stenosis: Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-05T23:13:12.130579"
-    },
-    "42233921": {
-      "title": "Impact of Residual Mitral Regurgitation and Gradient After M‑TEER: 1‑Year Outcomes From the CLASP IID Trial.",
-      "reported_at": "2026-06-05T23:13:12.130579"
-    },
-    "42218954": {
-      "title": "Flow Normalization and Left Ventricular Ejection Fraction Improvement After Transcatheter Aortic Valve Replacement Across Low-Flow Aortic Stenosis Phenotypes.",
-      "reported_at": "2026-06-05T23:13:12.130579"
-    },
-    "42229558": {
-      "title": "Balloon - Assisted Transaxillary Artery Closure (BATAC); A novel vascular closure approach in patients undergoing TAVI via percutaneous transaxillary access.",
-      "reported_at": "2026-06-05T23:13:12.130579"
-    },
-    "40878292": {
-      "title": "Atlas of interventional cardiology 2023: European Society of Cardiology and European Association of Percutaneous Coronary Interventions.",
-      "reported_at": "2026-06-05T23:13:12.130579"
-    },
     "41910411": {
       "title": "Role of Atrial Pacing Support in Cardiac Resynchronization Therapy: A Noninferiority Randomized Trial.",
       "reported_at": "2026-06-06T23:07:56.967280"
@@ -3471,6 +3451,26 @@
     "42496134": {
       "title": "Revascularization of coronary artery disease in heart failure: a European Journal of Heart Failure expert consensus statement.",
       "reported_at": "2026-12-02T17:16:30.443593"
+    },
+    "41823981": {
+      "title": "Prevalence and influence of cardiovascular kidney metabolic syndrome on outcomes after transcatheter aortic valve implantation.",
+      "reported_at": "2026-12-03T21:22:20.098233"
+    },
+    "42922442": {
+      "title": "Dual Versus Mono Antiplatelet Therapy in Mild Versus Moderate Ischemic Stroke: A Post Hoc Analysis of the ATAMIS Randomized Trial.",
+      "reported_at": "2026-12-03T21:22:20.098233"
+    },
+    "43069415": {
+      "title": "Comparative Efficacy of Pharmacological Treatments for Resistant Hypertension: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+      "reported_at": "2026-12-03T21:22:20.098233"
+    },
+    "41771107": {
+      "title": "Revascularization of atherosclerotic renal artery stenosis in patients with heart failure.",
+      "reported_at": "2026-12-03T21:22:20.098233"
+    },
+    "42685090": {
+      "title": "Type 2 diabetes and chronic kidney disease combinations in heart failure across the ejection fraction spectrum: clinical associations, medication use, and cause-specific outcomes: a contemporary, real-world analysis of the Swedish Heart Failure Registry.",
+      "reported_at": "2026-12-03T21:22:20.098233"
     }
   }
 }
