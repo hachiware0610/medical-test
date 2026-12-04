@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41910411": {
-      "title": "Role of Atrial Pacing Support in Cardiac Resynchronization Therapy: A Noninferiority Randomized Trial.",
-      "reported_at": "2026-06-06T23:07:56.967280"
-    },
-    "42227105": {
-      "title": "Diagnostic Yield of Cardiac CT to Detect Cardiac Thrombi in Patients With Acute Ischemic Stroke (AIS of HEARTS).",
-      "reported_at": "2026-06-06T23:07:56.967280"
-    },
-    "42179242": {
-      "title": "Prognostic Value of Right Atrial Strain in Patients With Moderate-to-Severe Tricuspid Regurgitation.",
-      "reported_at": "2026-06-06T23:07:56.967280"
-    },
-    "42216265": {
-      "title": "Association Between Predicting Risk of Cardiovascular Disease Events (PREVENT) Risk Scores and Subclinical Cardiovascular Disease: Insights From the Project Baseline Health Study.",
-      "reported_at": "2026-06-06T23:07:56.967280"
-    },
-    "41895360": {
-      "title": "Outcomes of Intracardiac Versus Transesophageal Echocardiography to Guide Left Atrial Appendage Occlusion: A Real-World Propensity-Matched Study.",
-      "reported_at": "2026-06-06T23:07:56.967280"
-    },
     "42246978": {
       "title": "Predicting lifetime cardiovascular risk and benefits of preventive treatment in patients with established atherosclerotic cardiovascular disease: the SMART-REACH2 model.",
       "reported_at": "2026-06-07T23:07:39.012361"
@@ -3471,6 +3451,14 @@
     "42685090": {
       "title": "Type 2 diabetes and chronic kidney disease combinations in heart failure across the ejection fraction spectrum: clinical associations, medication use, and cause-specific outcomes: a contemporary, real-world analysis of the Swedish Heart Failure Registry.",
       "reported_at": "2026-12-03T21:22:20.098233"
+    },
+    "42671367": {
+      "title": "Effect on Lipoprotein(a) Oxidized Phospholipids of Lepodisiran, an Extended-Duration siRNA Targeting Lipoprotein(a).",
+      "reported_at": "2026-12-04T10:57:01.085572"
+    },
+    "43126397": {
+      "title": "Aortic Valve Replacement Strategies in Patients with Bicuspid Aortic Stenosis and Depressed Left-Ventricular Ejection Fraction.",
+      "reported_at": "2026-12-04T10:57:01.085572"
     }
   }
 }
