@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41706079": {
-      "title": "Serial Myocardial Fibrosis Assessments Predict Outcomes in Patients With Hypertrophic Cardiomyopathy.",
-      "reported_at": "2026-06-08T23:15:33.932910"
-    },
-    "41833646": {
-      "title": "Cardiovascular Impact of Metabolic Surgery Across Patient and Surgery Subgroups: A Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-08T23:15:33.932910"
-    },
-    "42237914": {
-      "title": "Incremental Prognostic Value of Subendocardial Myocardial Flow Reserve in Patients With Normal Perfusion.",
-      "reported_at": "2026-06-08T23:15:33.932910"
-    },
-    "41778326": {
-      "title": "Cold-Induced Hypertension as Life-Environment Disease in Winter: Focus on Data From Japan.",
-      "reported_at": "2026-06-08T23:15:33.932910"
-    },
-    "41881096": {
-      "title": "Finerenone Versus Spironolactone for Cardio-Oncology Patients With Heart Failure: Comparative Outcomes from a Propensity-Matched Analysis.",
-      "reported_at": "2026-06-08T23:15:33.932910"
-    },
     "42251979": {
       "title": "Outcomes of left atrial appendage closure versus oral anticoagulation after catheter ablation among patients with higher and lower stroke risk: A sub-analysis of the OPTION clinical trial.",
       "reported_at": "2026-06-09T23:19:06.710648"
@@ -3451,6 +3431,26 @@
     "43137520": {
       "title": "Long-Term Outcome and Arrhythmic Risk Stratification in Genotyped Patients With Left Ventricular Ring-Like Scar: Data From the Fellowship of the Ring Network.",
       "reported_at": "2026-12-05T03:23:27.061308"
+    },
+    "42670293": {
+      "title": "Effects of Evolocumab on Mortality Outcomes in Patients Without Previous Myocardial Infarction or Stroke: A Prespecified Analysis of the VESALIUS-CV Randomized Clinical Trial.",
+      "reported_at": "2026-12-06T03:00:29.030193"
+    },
+    "43109217": {
+      "title": "Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association.",
+      "reported_at": "2026-12-06T03:00:29.030193"
+    },
+    "42998054": {
+      "title": "Impact of Statin and Aspirin Use on Dementia Diagnosis Stratified by Cardiovascular Risk.",
+      "reported_at": "2026-12-06T03:00:29.030193"
+    },
+    "42660203": {
+      "title": "Concurrent psychiatric, somatic, and social vulnerabilities in patients at increased cardiovascular risk in the Netherlands.",
+      "reported_at": "2026-12-06T03:00:29.030193"
+    },
+    "42555521": {
+      "title": "Periodontitis, epicardial adipose tissue and coronary events: the Swedish Cardiopulmonary Bioimage Study.",
+      "reported_at": "2026-12-06T03:00:29.030193"
     }
   }
 }
