@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42247196": {
-      "title": "P2Y12 inhibitor monotherapy after abbreviated dual antiplatelet therapy following percutaneous coronary intervention: a meta-analysis.",
-      "reported_at": "2026-06-10T23:27:58.913738"
-    },
-    "42264284": {
-      "title": "Takotsubo Syndrome: From Pathophysiology and Diagnosis to Management.",
-      "reported_at": "2026-06-10T23:27:58.913738"
-    },
-    "42264918": {
-      "title": "Improving the diagnostic performance of troponin assays for acute myocardial infarction in renal impairment.",
-      "reported_at": "2026-06-10T23:27:58.913738"
-    },
-    "42214397": {
-      "title": "Efficacy and safety of the CD40 ligand inhibitor dapirolizumab pegol in systemic lupus erythematosus (PHOENYCS GO): a randomised, double-blind, placebo-controlled, phase 3 trial.",
-      "reported_at": "2026-06-10T23:27:58.913738"
-    },
-    "42264286": {
-      "title": "Intracoronary Thrombolysis During Primary PCI for STEMI: An Updated Meta-Analysis of Randomized-Controlled Trials.",
-      "reported_at": "2026-06-10T23:27:58.913738"
-    },
     "42263147": {
       "title": "Use of Predicted Risk and Expected Benefit to Guide Decision-Making in Cardiovascular-Kidney-Metabolic Syndrome for the Primary Prevention of Cardiovascular Disease: A Scientific Statement From the American Heart Association and American College of Cardiology.",
       "reported_at": "2026-06-11T23:25:07.714492"
@@ -3451,6 +3431,26 @@
     "42216489": {
       "title": "Cardio-obstetrics care: challenging scenarios in heart failure and future directions.",
       "reported_at": "2026-12-07T03:03:17.653680"
+    },
+    "42251979": {
+      "title": "Outcomes of left atrial appendage closure vs oral anticoagulation after catheter ablation among patients with higher and lower stroke risk: A subanalysis of the OPTION clinical trial.",
+      "reported_at": "2026-12-08T07:26:35.121401"
+    },
+    "43102007": {
+      "title": "Direct Oral Anticoagulants Versus Warfarin According to Antiplatelet Therapy Use in Atrial Fibrillation: A Patient-Level Meta-Analysis of 4 Randomized Trials From COMBINE-AF.",
+      "reported_at": "2026-12-08T07:26:35.121401"
+    },
+    "42830154": {
+      "title": "Left Atrial Appendage Occlusion Among Cancer Patients With Atrial Fibrillation: A Systematic Review and Updated Meta-Analysis.",
+      "reported_at": "2026-12-08T07:26:35.121401"
+    },
+    "42392467": {
+      "title": "Feasibility and safety of combined left atrial appendage occlusion and catheter ablation in persistent atrial fibrillation with left atrial appendage thrombus: The COAT procedure.",
+      "reported_at": "2026-12-08T07:26:35.121401"
+    },
+    "42641842": {
+      "title": "MRI-guided multipolar functional substrate mapping identifies intramural conduction corridors: The TRAMPOLINE VT study.",
+      "reported_at": "2026-12-08T07:26:35.121401"
     }
   }
 }
