@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42263147": {
-      "title": "Use of Predicted Risk and Expected Benefit to Guide Decision-Making in Cardiovascular-Kidney-Metabolic Syndrome for the Primary Prevention of Cardiovascular Disease: A Scientific Statement From the American Heart Association and American College of Cardiology.",
-      "reported_at": "2026-06-11T23:25:07.714492"
-    },
-    "42263012": {
-      "title": "Use of Predicted Risk and Expected Benefit to Guide Decision-Making in Cardiovascular-Kidney-Metabolic Syndrome for the Primary Prevention of Cardiovascular Disease: A Scientific Statement From the American Heart Association and American College of Cardiology.",
-      "reported_at": "2026-06-11T23:25:07.714492"
-    },
-    "42263157": {
-      "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
-      "reported_at": "2026-06-11T23:25:07.714492"
-    },
-    "42265997": {
-      "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
-      "reported_at": "2026-06-11T23:25:07.714492"
-    },
-    "42268173": {
-      "title": "Prognostic Value of Tricuspid Regurgitation in Pulmonary Hypertension and Among the Different WHO Groups.",
-      "reported_at": "2026-06-11T23:25:07.714492"
-    },
     "42274428": {
       "title": "Impact of Concomitant Mitral Regurgitation in Moderate Aortic Stenosis: Assessment of Remodeling and Clinical Outcomes.",
       "reported_at": "2026-06-12T23:19:59.342850"
@@ -3451,6 +3431,26 @@
     "42641842": {
       "title": "MRI-guided multipolar functional substrate mapping identifies intramural conduction corridors: The TRAMPOLINE VT study.",
       "reported_at": "2026-12-08T07:26:35.121401"
+    },
+    "42670964": {
+      "title": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.",
+      "reported_at": "2026-12-09T06:29:38.084259"
+    },
+    "43132149": {
+      "title": "One-Year Device-Specific Outcomes After VIVO ISAR Polymer-Free Sirolimus-Eluting Stent Implantation With Intended Abbreviated Dual Antiplatelet Therapy: Interim SECURE Global Registry Analysis.",
+      "reported_at": "2026-12-09T06:29:38.084259"
+    },
+    "43126394": {
+      "title": "Evaluation of the Safety and Efficacy of Biodegradable Polymer-coated Sirolimus-eluting Stent in the Treatment of All-Comer Octo- and Nonagenarians with Coronary Artery Disease - Rationale and Design of the Cruz Senior Study.",
+      "reported_at": "2026-12-09T06:29:38.084259"
+    },
+    "43132148": {
+      "title": "Specialist Paramedic Attendance and Outcomes in Prehospital ST-Segment Elevation Myocardial Infarction Care.",
+      "reported_at": "2026-12-09T06:29:38.084259"
+    },
+    "43126398": {
+      "title": "Three-Year Outcomes of Drug-Coated Balloon Versus Drug-Eluting Stent in ST-Segment and Non-ST-Segment Elevation Myocardial Infarction.",
+      "reported_at": "2026-12-09T06:29:38.084259"
     }
   }
 }
