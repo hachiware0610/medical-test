@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42274428": {
-      "title": "Impact of Concomitant Mitral Regurgitation in Moderate Aortic Stenosis: Assessment of Remodeling and Clinical Outcomes.",
-      "reported_at": "2026-06-12T23:19:59.342850"
-    },
-    "40803818": {
-      "title": "Prevalence and prognostic implications of the Valve Academic Research Consortium-High Bleeding Risk criteria in patients undergoing transcatheter aortic valve implantation.",
-      "reported_at": "2026-06-12T23:19:59.342850"
-    },
-    "42250245": {
-      "title": "Prevalence and prognostic role of untreated moderate-to-severe tricuspid regurgitation: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-12T23:19:59.342850"
-    },
-    "42261921": {
-      "title": "Comparisons of the Burden and Quality of Care of Nonrheumatic Valvular Heart Disease in Asia and Globally.",
-      "reported_at": "2026-06-12T23:19:59.342850"
-    },
     "41667113": {
       "title": "Macrophage-specific circular RNA circHIPK2, inflammation, and fibrosis after myocardial infarction.",
       "reported_at": "2026-06-13T23:07:55.819738"
@@ -3451,6 +3435,26 @@
     "43126398": {
       "title": "Three-Year Outcomes of Drug-Coated Balloon Versus Drug-Eluting Stent in ST-Segment and Non-ST-Segment Elevation Myocardial Infarction.",
       "reported_at": "2026-12-09T06:29:38.084259"
+    },
+    "43146445": {
+      "title": "Gut Fungal-Bacterial Interactions Drive the Development of Hypertension.",
+      "reported_at": "2026-12-10T10:11:44.932824"
+    },
+    "43150552": {
+      "title": "Cardiovascular-Kidney-Liver-Metabolic Overlap and Finerenone in Heart Failure with Preserved Ejection Fraction.",
+      "reported_at": "2026-12-10T10:11:44.932824"
+    },
+    "42993885": {
+      "title": "BPR-30901649, an Angiotensinogen-Targeting Small Interfering RNA, Achieves Ultra-Durable Target Silencing and Sustained Blood Pressure Reduction Through 20 Weeks in Hypertensive Nonhuman Primates.",
+      "reported_at": "2026-12-10T10:11:44.932824"
+    },
+    "43152204": {
+      "title": "Microbiota-Associated Taurine Metabolism and Vascular Function in Hypertension.",
+      "reported_at": "2026-12-10T10:11:44.932824"
+    },
+    "43158101": {
+      "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications.",
+      "reported_at": "2026-12-10T10:11:44.932824"
     }
   }
 }
