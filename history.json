@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41667113": {
-      "title": "Macrophage-specific circular RNA circHIPK2, inflammation, and fibrosis after myocardial infarction.",
-      "reported_at": "2026-06-13T23:07:55.819738"
-    },
-    "40957670": {
-      "title": "Effect of ketone supplementation, a low-carbohydrate diet and a ketogenic diet on heart failure measures and outcomes: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-13T23:07:55.819738"
-    },
-    "41249040": {
-      "title": "Role of physician assistants and their impact on cardiology specialty training in the United Kingdom.",
-      "reported_at": "2026-06-13T23:07:55.819738"
-    },
-    "42276554": {
-      "title": "Sex-specific associations between midlife body mass index and later-life left atrial enlargement in the Hordaland health study.",
-      "reported_at": "2026-06-13T23:07:55.819738"
-    },
-    "42264014": {
-      "title": "Navigating Acute Pulmonary Embolism with Dilated Cardiomyopathy and Multisite Thrombosis.",
-      "reported_at": "2026-06-13T23:07:55.819738"
-    },
     "42267424": {
       "title": "Gout and Risk of Ischemic Stroke in Patients With Atrial Fibrillation: A Nationwide Cohort Study.",
       "reported_at": "2026-06-14T23:12:06.453244"
@@ -3455,6 +3435,14 @@
     "43158101": {
       "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications.",
       "reported_at": "2026-12-10T10:11:44.932824"
+    },
+    "43160546": {
+      "title": "Clinical Outcomes of Robotic Mitral Valve Surgery in the United States: A Meta-Analysis.",
+      "reported_at": "2026-12-11T11:25:05.194924"
+    },
+    "43148849": {
+      "title": "Agreement Among 4 Methods for Estimating Predicted Prosthesis-Patient Mismatch and Their Relation to the Residual Echocardiographic Gradient and Survival in Transfemoral Transcatheter Aortic Valve Implantation.",
+      "reported_at": "2026-12-11T11:25:05.194924"
     }
   }
 }
