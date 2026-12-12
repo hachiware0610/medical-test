@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42267424": {
-      "title": "Gout and Risk of Ischemic Stroke in Patients With Atrial Fibrillation: A Nationwide Cohort Study.",
-      "reported_at": "2026-06-14T23:12:06.453244"
-    },
-    "41056187": {
-      "title": "Genetic variants of glucose-dependent insulinotropic polypeptide (GIP) signalling as proxy for body weight reduction and cardiovascular risk.",
-      "reported_at": "2026-06-14T23:12:06.453244"
-    },
-    "42264283": {
-      "title": "GLP-1 Receptor Agonists and Primary Prevention of Cancer Therapy-Related Cardiac Dysfunction.",
-      "reported_at": "2026-06-14T23:12:06.453244"
-    },
-    "42270564": {
-      "title": "Persistent gaps in management and risk factor control among patients with atherosclerotic cardiovascular disease: All of us research program.",
-      "reported_at": "2026-06-14T23:12:06.453244"
-    },
-    "42261656": {
-      "title": "Subtypes of Hypertension 2 to 7 Years After First Pregnancy.",
-      "reported_at": "2026-06-14T23:12:06.453244"
-    },
     "42261985": {
       "title": "Cardio-Oncologic Considerations in Heart Failure With Mildly Reduced Ejection Fraction: Prevalence and Prognostic Impact of Malignancies.",
       "reported_at": "2026-06-15T23:48:05.150468"
@@ -3443,6 +3423,18 @@
     "43148849": {
       "title": "Agreement Among 4 Methods for Estimating Predicted Prosthesis-Patient Mismatch and Their Relation to the Residual Echocardiographic Gradient and Survival in Transfemoral Transcatheter Aortic Valve Implantation.",
       "reported_at": "2026-12-11T11:25:05.194924"
+    },
+    "43146459": {
+      "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+      "reported_at": "2026-12-12T11:43:52.874758"
+    },
+    "43170749": {
+      "title": "Clinical Utility of Aortic Valve Calcium Score in Bicuspid Aortic Valve Stenosis: An International Multicenter Study.",
+      "reported_at": "2026-12-12T11:43:52.874758"
+    },
+    "43158657": {
+      "title": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy.",
+      "reported_at": "2026-12-12T11:43:52.874758"
     }
   }
 }
