@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42261985": {
-      "title": "Cardio-Oncologic Considerations in Heart Failure With Mildly Reduced Ejection Fraction: Prevalence and Prognostic Impact of Malignancies.",
-      "reported_at": "2026-06-15T23:48:05.150468"
-    },
-    "42248158": {
-      "title": "Efficacy and safety of finerenone in patients with chronic kidney disease: an individual participant data pooled analysis (INFINITY).",
-      "reported_at": "2026-06-15T23:48:05.150468"
-    },
-    "40533148": {
-      "title": "Severity of mobility limitation and adverse outcomes in heart failure.",
-      "reported_at": "2026-06-15T23:48:05.150468"
-    },
-    "42113540": {
-      "title": "Predictors of Long-Term Outcomes in Hypertrophic Cardiomyopathy: The NHLBI HCM Registry.",
-      "reported_at": "2026-06-15T23:48:05.150468"
-    },
-    "41951138": {
-      "title": "Mortality and Morbidity Benefit After Influenza Vaccination in High Cardiovascular Risk Population: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-15T23:48:05.150468"
-    },
     "41667137": {
       "title": "Computed tomography-guided vs conventional catheter ablation for ventricular tachycardia: the InEurHeart trial.",
       "reported_at": "2026-06-16T23:26:28.277475"
@@ -3435,6 +3415,26 @@
     "43158657": {
       "title": "Ventricular Arrhythmia Recurrence After Severe Arrhythmic Presentation in Acute Myocarditis: Implications for Defibrillator Strategy.",
       "reported_at": "2026-12-12T11:43:52.874758"
+    },
+    "43158263": {
+      "title": "Age- and Sex-Adjusted Reference Values of Myocardial Flow Reserve From a Large Multicenter Referral Cohort for Personalized Cardiovascular Risk Assessment.",
+      "reported_at": "2026-12-13T09:28:25.733561"
+    },
+    "43170459": {
+      "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "reported_at": "2026-12-13T09:28:25.733561"
+    },
+    "43165632": {
+      "title": "A New Era of Integrated Cardiovascular Disease Primary Prevention Across the Life Course.",
+      "reported_at": "2026-12-13T09:28:25.733561"
+    },
+    "43160541": {
+      "title": "Trends, Determinants, and the Treatment Gap in Guideline-Concordant Cardiovascular Triple-Class Pharmacotherapy Among US Adults With Atherosclerotic Cardiovascular Disease.",
+      "reported_at": "2026-12-13T09:28:25.733561"
+    },
+    "43159101": {
+      "title": "Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.",
+      "reported_at": "2026-12-13T09:28:25.733561"
     }
   }
 }
