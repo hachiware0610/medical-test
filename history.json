@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41911016": {
-      "title": "Intravascular Ultrasound-Guided or Angiography-Guided Complex High-Risk PCI.",
-      "reported_at": "2026-06-17T23:27:44.522053"
-    },
-    "41911017": {
-      "title": "IVUS-Guided versus Angiography-Guided PCI in Unprotected Left Main Coronary Disease.",
-      "reported_at": "2026-06-17T23:27:44.522053"
-    },
-    "41276292": {
-      "title": "Validation of the European Society of Cardiology 0/1-hour algorithm for chest pain triage in Asian emergency departments: a multinational stepped-wedge cluster-randomised trial.",
-      "reported_at": "2026-06-17T23:27:44.522053"
-    },
-    "41916500": {
-      "title": "Sirolimus-Coated Balloon With Phospholipid Nanocarriers or Biodegradable Polymer Microspheres for Treatment of Coronary Artery Disease.",
-      "reported_at": "2026-06-17T23:27:44.522053"
-    },
-    "42290366": {
-      "title": "Sirolimus-Eluting Balloon With Provisional Stenting Versus Systematic Drug-Eluting Stent Implantation to Treat De Novo Coronary Lesions: A Randomized, Open-Label, Noninferiority Trial.",
-      "reported_at": "2026-06-17T23:27:44.522053"
-    },
     "41953982": {
       "title": "Phone-Based Intervention Under Nurse Guidance for Control of Hypertension After Stroke: A Randomized Multicenter Phase 3 Trial in Ghana.",
       "reported_at": "2026-06-18T23:47:58.546928"
@@ -3435,6 +3415,26 @@
     "42455121": {
       "title": "Trientine for hypertrophic cardiomyopathy: a phase 2 trial.",
       "reported_at": "2026-12-14T09:52:39.921547"
+    },
+    "42669133": {
+      "title": "Low-Voltage Ablation in Persistent Atrial Fibrillation: The IDEAL-AF Randomized Clinical Trial.",
+      "reported_at": "2026-12-15T16:00:12.303965"
+    },
+    "42667231": {
+      "title": "Pulmonary Vein Isolation Using Pulsed Field Ablation With vs Without Posterior Wall Isolation in Patients With Symptomatic Persistent Atrial Fibrillation: The PIFPAF-PFA Randomized Clinical Trial.",
+      "reported_at": "2026-12-15T16:00:12.303965"
+    },
+    "43184262": {
+      "title": "Early Versus Delayed Catheter Ablation of Ventricular Arrhythmias Following Acute Coronary Syndrome: Timing and Survival.",
+      "reported_at": "2026-12-15T16:00:12.303965"
+    },
+    "43158660": {
+      "title": "Impact of Genotype on Peri-Aortic Ventricular Tachycardia Ablation Outcomes.",
+      "reported_at": "2026-12-15T16:00:12.303965"
+    },
+    "43158653": {
+      "title": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial.",
+      "reported_at": "2026-12-15T16:00:12.303965"
     }
   }
 }
