@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41953982": {
-      "title": "Phone-Based Intervention Under Nurse Guidance for Control of Hypertension After Stroke: A Randomized Multicenter Phase 3 Trial in Ghana.",
-      "reported_at": "2026-06-18T23:47:58.546928"
-    },
-    "42307495": {
-      "title": "Treatment of Cardiometabolic Risk Factors Among U.S. Adults With Cardiovascular-Kidney-Metabolic Syndrome.",
-      "reported_at": "2026-06-18T23:47:58.546928"
-    },
-    "42294767": {
-      "title": "Blood Levels of Angiotensinogen and Risk of Ischemic Stroke: The Multi-Ethnic Study of Atherosclerosis.",
-      "reported_at": "2026-06-18T23:47:58.546928"
-    },
-    "42294771": {
-      "title": "Three-Year Durability of Radiofrequency Renal Denervation: SPYRAL HTN-ON MED.",
-      "reported_at": "2026-06-18T23:47:58.546928"
-    },
-    "42299672": {
-      "title": "Single Interventions (Pharmacological or Renal Denervation) Are Not Sufficient to Achieve Blood Pressure Control in Resistant Hypertension a Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-06-18T23:47:58.546928"
-    },
     "42059855": {
       "title": "Automated Alerts to Improve Timely Evaluation and Treatment of Valvular Heart Disease: The ALERT Trial.",
       "reported_at": "2026-06-19T23:01:02.349873"
@@ -3435,6 +3415,26 @@
     "43158653": {
       "title": "Long-Term Outcomes of Left Bundle Branch Pacing in Bradycardia: A Propensity-Weighted Emulated Clinical Trial.",
       "reported_at": "2026-12-15T16:00:12.303965"
+    },
+    "43187242": {
+      "title": "Dynamic antithrombotic management in atrial fibrillation: balancing stroke, ischaemic and bleeding risk across different clinical scenarios.",
+      "reported_at": "2026-12-16T09:43:41.629279"
+    },
+    "42223115": {
+      "title": "Standard modifiable risk factors among patients undergoing percutaneous coronary intervention: prevalence and impact.",
+      "reported_at": "2026-12-16T09:43:41.629279"
+    },
+    "43187131": {
+      "title": "Optical Coherence Tomography Guidance for Left Main Coronary Intervention: Results From the OCCUPI Randomized Trial.",
+      "reported_at": "2026-12-16T09:43:41.629279"
+    },
+    "43160543": {
+      "title": "Routine Use of IntraVascular UltraSound in Complex Percutaneous Coronary Interventions: Insights from an Updated Meta-Analysis with a Trial Sequential Analysis.",
+      "reported_at": "2026-12-16T09:43:41.629279"
+    },
+    "43159651": {
+      "title": "Coronary-Artery Bypass Grafting.",
+      "reported_at": "2026-12-16T09:43:41.629279"
     }
   }
 }
