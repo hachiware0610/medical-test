@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41778951": {
-      "title": "Mitral Annular Calcification-Related Mitral Stenosis: 5-Year Outcomes and Prognostic Determinants in the JAMAC Study.",
-      "reported_at": "2026-06-20T23:12:10.851058"
-    },
-    "41903925": {
-      "title": "Transcatheter Chordal Repair for Degenerative Mitral Regurgitation: Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-20T23:12:10.851058"
-    },
-    "42307514": {
-      "title": "Integrated Coronary CT Angiography Assessment of Plaque Vulnerability and Clinical Outcomes: The Morphology-Inflammation-Burden (MIB) Score.",
-      "reported_at": "2026-06-20T23:12:10.851058"
-    },
-    "41194751": {
-      "title": "Transcatheter Mitral Valve Replacement for Severe Mitral Annular Calcification: Primary Outcomes From the SUMMIT-MAC Study.",
-      "reported_at": "2026-06-20T23:12:10.851058"
-    },
-    "41903922": {
-      "title": "Global Longitudinal Strain and Left Ventricular Mechanical Dispersion in Patients With Preserved Ejection Fraction and Sudden Cardiac Arrest.",
-      "reported_at": "2026-06-20T23:12:10.851058"
-    },
     "42320613": {
       "title": "Retinal Microvascular Signatures as Early Predictors of Cardiovascular Risk: Integrating Pathophysiology, Molecular Insights, and Artificial Intelligence.",
       "reported_at": "2026-06-21T23:16:34.958691"
@@ -3435,6 +3415,26 @@
     "43187239": {
       "title": "Diastolic function parameters in adult childhood cancer survivors: the Swiss CardioOnco Study.",
       "reported_at": "2026-12-17T02:04:50.894183"
+    },
+    "41672766": {
+      "title": "Updated 5-year outcomes of transcatheter versus surgical aortic valve replacement in patients with severe aortic stenosis at low- to intermediate-surgical risk: a systematic review.",
+      "reported_at": "2026-12-18T01:15:45.198324"
+    },
+    "43172567": {
+      "title": "Changes in Mitral Valve Hemodynamics in Patients with Mitral Annulus Calcification and Severe Aortic Stenosis Treated with Transcatheter Aortic Valve Implantation.",
+      "reported_at": "2026-12-18T01:15:45.198324"
+    },
+    "43186870": {
+      "title": "Von Willebrand Factor in Transcatheter Mitral and Tricuspid Valve Interventions.",
+      "reported_at": "2026-12-18T01:15:45.198324"
+    },
+    "43187137": {
+      "title": "Antithrombotic Therapy in Patients With Atrial Fibrillation After TAVR: A Prespecified Analysis of ENVISAGE-TAVI AF.",
+      "reported_at": "2026-12-18T01:15:45.198324"
+    },
+    "43000096": {
+      "title": "Identifying Structural Heart Disease and Prioritizing Echocardiography Through Artificial Intelligence-Enabled Tele-ECG: An External Validation of the PROVAR+ Study.",
+      "reported_at": "2026-12-18T01:15:45.198324"
     }
   }
 }
