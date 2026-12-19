@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42320613": {
-      "title": "Retinal Microvascular Signatures as Early Predictors of Cardiovascular Risk: Integrating Pathophysiology, Molecular Insights, and Artificial Intelligence.",
-      "reported_at": "2026-06-21T23:16:34.958691"
-    },
-    "41603358": {
-      "title": "Non-antiarrhythmic pharmacotherapy in cardio-renal-metabolic disease and incident atrial fibrillation: a trial meta-analysis.",
-      "reported_at": "2026-06-21T23:16:34.958691"
-    },
-    "42312355": {
-      "title": "Study of Antithrombotic Treatment After Intracerebral Hemorrhage-Antiplatelets: A Randomized Trial.",
-      "reported_at": "2026-06-21T23:16:34.958691"
-    },
-    "42294757": {
-      "title": "The <i>GNB3</i> C825T Polymorphism Is Associated With Decreased Risk of Recurrence of Large-Artery Atherosclerotic Acute Ischemic Stroke.",
-      "reported_at": "2026-06-21T23:16:34.958691"
-    },
-    "42290618": {
-      "title": "Cholesterol-lowering therapy from childhood/adolescence and long-term outcomes in familial hypercholesterolaemia: the SAFEHEART study.",
-      "reported_at": "2026-06-21T23:16:34.958691"
-    },
     "41878858": {
       "title": "Evolution and Transformation of Hypertrophic Cardiomyopathy From a High Risk to a Treatable Low Mortality Disease With Contemporary Clinical Research Strategies.",
       "reported_at": "2026-06-22T23:22:54.289416"
@@ -3435,6 +3415,26 @@
     "43000096": {
       "title": "Identifying Structural Heart Disease and Prioritizing Echocardiography Through Artificial Intelligence-Enabled Tele-ECG: An External Validation of the PROVAR+ Study.",
       "reported_at": "2026-12-18T01:15:45.198324"
+    },
+    "43191139": {
+      "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+      "reported_at": "2026-12-19T01:03:21.481290"
+    },
+    "43192652": {
+      "title": "Outpatient Cardiac Diagnostic Testing in the US Medicaid Population Between 2018 and 2023.",
+      "reported_at": "2026-12-19T01:03:21.481290"
+    },
+    "43186068": {
+      "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+      "reported_at": "2026-12-19T01:03:21.481290"
+    },
+    "43205862": {
+      "title": "Cardiac Structure, Function, and Hemodynamics following Catheter Ablation of Atrial Fibrillation Across the Spectrum of HFpEF: An Observational Study.",
+      "reported_at": "2026-12-19T01:03:21.481290"
+    },
+    "42446895": {
+      "title": "Cardiac myosin-binding protein C in community-based patients with suspected heart failure.",
+      "reported_at": "2026-12-19T01:03:21.481290"
     }
   }
 }
