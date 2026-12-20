@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41878858": {
-      "title": "Evolution and Transformation of Hypertrophic Cardiomyopathy From a High Risk to a Treatable Low Mortality Disease With Contemporary Clinical Research Strategies.",
-      "reported_at": "2026-06-22T23:22:54.289416"
-    },
-    "42106991": {
-      "title": "Efficacy and Safety of Digitalis Glycosides in Heart Failure: A Meta-Analysis.",
-      "reported_at": "2026-06-22T23:22:54.289416"
-    },
-    "42153290": {
-      "title": "Multidimensional Social Adversity and Mortality in People With HIV Infection and Heart Failure: Insights From NYC Health + Hospitals HIV-Heart Failure Cohort.",
-      "reported_at": "2026-06-22T23:22:54.289416"
-    },
-    "42312386": {
-      "title": "Strategies for Optimizing Heart Failure Care in the Older Adult: A Scientific Statement From the American Heart Association.",
-      "reported_at": "2026-06-22T23:22:54.289416"
-    },
-    "42106990": {
-      "title": "Digoxin in Patients With Symptomatic Rheumatic Heart Disease: A Randomized Clinical Trial.",
-      "reported_at": "2026-06-22T23:22:54.289416"
-    },
     "42333667": {
       "title": "Sex Differences in Characteristics and Outcomes Among Patients With Hypertrophic Cardiomyopathy: Insights From the REVEAL-HCM Study.",
       "reported_at": "2026-06-23T23:10:45.545610"
@@ -3435,6 +3415,26 @@
     "42446895": {
       "title": "Cardiac myosin-binding protein C in community-based patients with suspected heart failure.",
       "reported_at": "2026-12-19T01:03:21.481290"
+    },
+    "43189028": {
+      "title": "Polygenic risk scores for cardiovascular disease: towards precision medicine.",
+      "reported_at": "2026-12-20T00:31:44.713374"
+    },
+    "43203162": {
+      "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.",
+      "reported_at": "2026-12-20T00:31:44.713374"
+    },
+    "43202381": {
+      "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association.",
+      "reported_at": "2026-12-20T00:31:44.713374"
+    },
+    "41791869": {
+      "title": "Reimagining Thomas Lewis's perspective: using artificial intelligence tools to predict cardiovascular risk from computed tomography.",
+      "reported_at": "2026-12-20T00:31:44.713374"
+    },
+    "43191343": {
+      "title": "Heart failure with preserved ejection fraction and atrial fibrillation: diagnosis and treatment.",
+      "reported_at": "2026-12-20T00:31:44.713374"
     }
   }
 }
