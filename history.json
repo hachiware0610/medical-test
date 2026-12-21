@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42333667": {
-      "title": "Sex Differences in Characteristics and Outcomes Among Patients With Hypertrophic Cardiomyopathy: Insights From the REVEAL-HCM Study.",
-      "reported_at": "2026-06-23T23:10:45.545610"
-    },
-    "42302958": {
-      "title": "Preprocedural hs-CRP Level Predicts Long-Term Outcomes After First Radiofrequency Ablation in Patients With Non-Valvular Atrial Fibrillation: Insights From the China-AF Cohort.",
-      "reported_at": "2026-06-23T23:10:45.545610"
-    },
-    "42315346": {
-      "title": "Public versus private hospital pathways after emergency medical services transport for atrial fibrillation: a population-based cohort study.",
-      "reported_at": "2026-06-23T23:10:45.545610"
-    },
-    "42320659": {
-      "title": "Left Ventricular Fibrosis in Atrial Fibrillation and Heart Failure with Reduced Ejection Fraction: A Comprehensive Review of Mechanisms, Clinical Implications, and Therapeutic Perspectives.",
-      "reported_at": "2026-06-23T23:10:45.545610"
-    },
-    "42333668": {
-      "title": "Dynamic Risk Trajectories for Sudden Cardiac Arrest: The Role of Recurrent Cardiovascular Events.",
-      "reported_at": "2026-06-23T23:10:45.545610"
-    },
     "41778947": {
       "title": "Real-Time Heart Team for Revascularization in Complex Coronary Artery Disease: The EHEART Randomized Trial.",
       "reported_at": "2026-06-24T23:06:20.725733"
@@ -3435,6 +3415,26 @@
     "43191343": {
       "title": "Heart failure with preserved ejection fraction and atrial fibrillation: diagnosis and treatment.",
       "reported_at": "2026-12-20T00:31:44.713374"
+    },
+    "42178507": {
+      "title": "Cost-effectiveness of finerenone in heart failure with mildly reduced or preserved ejection fraction: Insights from FINEARTS-HF.",
+      "reported_at": "2026-12-21T00:56:52.423322"
+    },
+    "42216490": {
+      "title": "Outpatient worsening heart failure in transthyretin amyloid cardiomyopathy: findings from ATTRibute-CM.",
+      "reported_at": "2026-12-21T00:56:52.423322"
+    },
+    "41955610": {
+      "title": "AB-1002 gene therapy expressing active protein phosphatase inhibitor-1 in heart failure: rationale and study design of the GenePHIT trial.",
+      "reported_at": "2026-12-21T00:56:52.423322"
+    },
+    "42748047": {
+      "title": "Mortality benefit and lifetime survival gains with vericiguat in HFrEF: Bayesian and actuarial analyses of the VICTOR trial.",
+      "reported_at": "2026-12-21T00:56:52.423322"
+    },
+    "42706896": {
+      "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
+      "reported_at": "2026-12-21T00:56:52.423322"
     }
   }
 }
