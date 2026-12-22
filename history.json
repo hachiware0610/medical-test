@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41778947": {
-      "title": "Real-Time Heart Team for Revascularization in Complex Coronary Artery Disease: The EHEART Randomized Trial.",
-      "reported_at": "2026-06-24T23:06:20.725733"
-    },
-    "42336344": {
-      "title": "Effect of Prior Coronary Artery Disease on Troponin Kinetics and Its Prognostic Association in Acute Pulmonary Embolism.",
-      "reported_at": "2026-06-24T23:06:20.725733"
-    },
-    "42323984": {
-      "title": "Fractional Flow Reserve-Guided Versus Coronary Angiography Alone for Guiding Coronary Artery Bypass Grafting: A Meta-Analysis of Randomized Trials.",
-      "reported_at": "2026-06-24T23:06:20.725733"
-    },
-    "42183757": {
-      "title": "Lipoprotein(a) Levels, Risk of Cardiovascular Events, and Benefit of Evolocumab: Findings From the VESALIUS-CV Trial.",
-      "reported_at": "2026-06-24T23:06:20.725733"
-    },
-    "42331611": {
-      "title": "Coronary microvascular dysfunction in menopausal women.",
-      "reported_at": "2026-06-24T23:06:20.725733"
-    },
     "42336624": {
       "title": "Heart failure and renal outcomes with angiotensin receptor blockers compared with calcium channel blockers in patients with chronic kidney disease: a target trial emulation.",
       "reported_at": "2026-06-25T23:21:11.007195"
@@ -3435,6 +3415,26 @@
     "42706896": {
       "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial.",
       "reported_at": "2026-12-21T00:56:52.423322"
+    },
+    "42960744": {
+      "title": "Outcomes of Transcatheter Aortic Valve Replacement in the Middle East and North Africa: A Systematic Review and Meta-Analysis.",
+      "reported_at": "2026-12-22T03:04:36.483406"
+    },
+    "43218206": {
+      "title": "Clinical and Genetic Characteristics of Pediatric Hypertrophic Cardiomyopathy in Japan: A Multicenter Study with Validation of Sudden Cardiac Death Risk Models.",
+      "reported_at": "2026-12-22T03:04:36.483406"
+    },
+    "43218222": {
+      "title": "Long-Term Cardiovascular Outcomes of Rapid Deployment Versus Conventional Bioprosthetic Valves in Patients With Aortic Stenosis: A Systematic Review and Meta-Analysis of Randomized and Propensity-Matched Studies.",
+      "reported_at": "2026-12-22T03:04:36.483406"
+    },
+    "43218203": {
+      "title": "Left Atrial Versus Biatrial Surgical Ablation in Patients With Atrial Fibrillation: Keep It Simple?",
+      "reported_at": "2026-12-22T03:04:36.483406"
+    },
+    "43205529": {
+      "title": "Prognostic Value of Right Ventricular Dysfunction in Patients with Electrical Storm.",
+      "reported_at": "2026-12-22T03:04:36.483406"
     }
   }
 }
