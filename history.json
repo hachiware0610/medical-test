@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42336624": {
-      "title": "Heart failure and renal outcomes with angiotensin receptor blockers compared with calcium channel blockers in patients with chronic kidney disease: a target trial emulation.",
-      "reported_at": "2026-06-25T23:21:11.007195"
-    },
-    "42345114": {
-      "title": "Rural Health and Health Disparities in Hypertension Management: A Scientific Statement From the American Heart Association.",
-      "reported_at": "2026-06-25T23:21:11.007195"
-    },
-    "42333684": {
-      "title": "Macrophage-Dependent Intercellular Crosstalk in Multiphenotypic Heart Failure With Preserved Ejection Fraction.",
-      "reported_at": "2026-06-25T23:21:11.007195"
-    },
-    "42333637": {
-      "title": "Association of Within-Visit Blood Pressure Changes With Cardiovascular Disease and Mortality Among Individuals Without a History of Hypertension: Results From the UK Biobank.",
-      "reported_at": "2026-06-25T23:21:11.007195"
-    },
-    "42333702": {
-      "title": "Hypertensive Disorders of Pregnancy Associated With Cerebral Small Vessel Disease Decades Later.",
-      "reported_at": "2026-06-25T23:21:11.007195"
-    },
     "41706073": {
       "title": "Mitral Valve Repair for Degenerative MR With Moderate or Less Tricuspid Regurgitation: 2-Year Outcomes From a Multicenter Echocardiographic Core Laboratory-Adjudicated Cohort.",
       "reported_at": "2026-06-26T23:09:42.573810"
@@ -3435,6 +3415,26 @@
     "43205529": {
       "title": "Prognostic Value of Right Ventricular Dysfunction in Patients with Electrical Storm.",
       "reported_at": "2026-12-22T03:04:36.483406"
+    },
+    "43196521": {
+      "title": "Role of Body Mass Index in the Bleeding Risk of Patients Acute Coronary Syndrome With Percutaneous Coronary Intervention: An Accompanying Accessory or an Onlooker? Findings From the CCC-ACS Project.",
+      "reported_at": "2026-12-23T01:59:09.409864"
+    },
+    "42998244": {
+      "title": "Long-Term Survival After Initial Invasive or Conservative Management of Stable Coronary Disease in ISCHEMIA-EXTEND.",
+      "reported_at": "2026-12-23T01:59:09.409864"
+    },
+    "43009455": {
+      "title": "Percutaneous Coronary Intervention in Patients on Dialysis: Insights From a Nationwide Registry Analysis.",
+      "reported_at": "2026-12-23T01:59:09.409864"
+    },
+    "43218247": {
+      "title": "Synergizing Myocardial Perfusion Heterogeneity and Clinical Dynamics for Post-Percutaneous Coronary Intervention Risk Stratification: A 17-Slot Anatomically Aligned Multimodal Deep Learning Approach.",
+      "reported_at": "2026-12-23T01:59:09.409864"
+    },
+    "42175583": {
+      "title": "Cardiovascular events after acute myocardial infarction complicated by low ejection fraction and/or congestion: a landmark analysis of the PARADISE-MI trial.",
+      "reported_at": "2026-12-23T01:59:09.409864"
     }
   }
 }
