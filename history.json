@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41706073": {
-      "title": "Mitral Valve Repair for Degenerative MR With Moderate or Less Tricuspid Regurgitation: 2-Year Outcomes From a Multicenter Echocardiographic Core Laboratory-Adjudicated Cohort.",
-      "reported_at": "2026-06-26T23:09:42.573810"
-    },
-    "42331411": {
-      "title": "Balloon-Assisted Translocation of the Mitral Anterior Leaflet to Prevent Outflow Tract Obstruction During TMVR: The BATMAN Registry.",
-      "reported_at": "2026-06-26T23:09:42.573810"
-    },
-    "42333650": {
-      "title": "External Validation of Published Scoring Systems to Predict Incident Atrial Fibrillation After Cryptogenic Stroke/Embolic Stroke of Undetermined Source.",
-      "reported_at": "2026-06-26T23:09:42.573810"
-    },
-    "42104906": {
-      "title": "Angiotensin Receptor Neprilysin Inhibitor in Heart Failure With Preserved Ejection Fraction and Secondary Mitral Regurgitation: The PRAISE-MR Randomized Trial.",
-      "reported_at": "2026-06-26T23:09:42.573810"
-    },
-    "42331126": {
-      "title": "Transmitral Pressure Gradient and Residual Mitral Regurgitation After Transcatheter Edge-to-Edge Repair in Patients With and Without Hemodialysis.",
-      "reported_at": "2026-06-26T23:09:42.573810"
-    },
     "40912900": {
       "title": "Midterm outcomes of rheumatic mitral valve repair versus replacement in a dual-centre retrospective study.",
       "reported_at": "2026-06-27T23:05:18.941171"
@@ -3435,6 +3415,26 @@
     "42175583": {
       "title": "Cardiovascular events after acute myocardial infarction complicated by low ejection fraction and/or congestion: a landmark analysis of the PARADISE-MI trial.",
       "reported_at": "2026-12-23T01:59:09.409864"
+    },
+    "43018511": {
+      "title": "Left Atrial Appendage Closure in Patients Considered Unsuitable for Oral Anticoagulation: Randomized Outcomes Through 5 Years in ASAP-TOO.",
+      "reported_at": "2026-12-24T02:17:35.042896"
+    },
+    "42669134": {
+      "title": "Time in blood pressure range and cardiovascular outcomes in HFmrEF/HFpEF: a pooled participant-level analysis of four large-scale trials.",
+      "reported_at": "2026-12-24T02:17:35.042896"
+    },
+    "41771150": {
+      "title": "Combination of heart failure and atrial fibrillation worsens ethnicity-related disparity: an individual patient-level meta-analysis of randomized trials.",
+      "reported_at": "2026-12-24T02:17:35.042896"
+    },
+    "42250245": {
+      "title": "Prevalence and prognostic role of untreated moderate-to-severe tricuspid regurgitation: a systematic review and meta-analysis.",
+      "reported_at": "2026-12-24T02:17:35.042896"
+    },
+    "41771092": {
+      "title": "Role of natriuretic peptides and cardiac troponins in staging hypertensive heart disease: the REMODEL study.",
+      "reported_at": "2026-12-24T02:17:35.042896"
     }
   }
 }
