@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "40912900": {
-      "title": "Midterm outcomes of rheumatic mitral valve repair versus replacement in a dual-centre retrospective study.",
-      "reported_at": "2026-06-27T23:05:18.941171"
-    },
-    "42360276": {
-      "title": "Advancing Quality in the Evaluation, Surveillance, and Management of Aortic Stenosis: A Report From the AHA Target: AS Registry.",
-      "reported_at": "2026-06-27T23:05:18.941171"
-    },
-    "42342008": {
-      "title": "Feasibility and Yield of a Diagnostic Protocol for Myocardial Infarction with Non-Obstructive Coronary Arteries.",
-      "reported_at": "2026-06-27T23:05:18.941171"
-    },
-    "41115769": {
-      "title": "Ventricular arrhythmias during exercise in patients with mitral valve prolapse.",
-      "reported_at": "2026-06-27T23:05:18.941171"
-    },
-    "41224486": {
-      "title": "Exploring postmortem practices for cardiac device interrogation in the UK.",
-      "reported_at": "2026-06-27T23:05:18.941171"
-    },
     "42345116": {
       "title": "Blood Pressure Variability and Outcomes Across Antihypertensive Regimens.",
       "reported_at": "2026-06-28T23:04:55.949741"
@@ -3435,6 +3415,26 @@
     "41771092": {
       "title": "Role of natriuretic peptides and cardiac troponins in staging hypertensive heart disease: the REMODEL study.",
       "reported_at": "2026-12-24T02:17:35.042896"
+    },
+    "43113385": {
+      "title": "Clinical and haemodynamic outcomes of contemporary transcatheter heart valves in women: a subanalysis of a randomised controlled trial.",
+      "reported_at": "2026-12-25T02:12:55.523179"
+    },
+    "43051980": {
+      "title": "Nationwide transcatheter aortic valve implantation rollout and cardiac-origin out-of-hospital cardiac arrest in the elderly.",
+      "reported_at": "2026-12-25T02:12:55.523179"
+    },
+    "41565460": {
+      "title": "Impact and prognostic implications of aortic stenosis across the heart failure spectrum: a cohort study.",
+      "reported_at": "2026-12-25T02:12:55.523179"
+    },
+    "42869635": {
+      "title": "Transcatheter mitral valve replacement using transcatheter aortic valve implants in the mitral position: a UK multicentre experience.",
+      "reported_at": "2026-12-25T02:12:55.523179"
+    },
+    "42963127": {
+      "title": "Baseline gradient, valve morphology and left ventricular recovery and survival after TAVR in reduced-ejection-fraction aortic stenosis: a retrospective cohort study.",
+      "reported_at": "2026-12-25T02:12:55.523179"
     }
   }
 }
