@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42345116": {
-      "title": "Blood Pressure Variability and Outcomes Across Antihypertensive Regimens.",
-      "reported_at": "2026-06-28T23:04:55.949741"
-    },
-    "42349938": {
-      "title": "Long-term cardiovascular outcomes in patients hospitalised with acute coronary syndrome subtypes in Western Australia, 2002-2019.",
-      "reported_at": "2026-06-28T23:04:55.949741"
-    },
-    "42137960": {
-      "title": "Laroprovstat, the First Oral Small-Molecule PCSK9 Inhibitor for the Treatment of Hypercholesterolemia: Results From a Randomized, Single-Blind, Placebo-Controlled Phase 1 Trial in Treatment-Naïve Patients.",
-      "reported_at": "2026-06-28T23:04:55.949741"
-    },
-    "42341483": {
-      "title": "Optimizing lipoprotein(a) testing for immediate clinical impact in primary prevention.",
-      "reported_at": "2026-06-28T23:04:55.949741"
-    },
-    "42341796": {
-      "title": "Safety, pharmacokinetics, and exploratory efficacy of the oral ghrelin receptor agonist AC01 in heart failure with reduced ejection fraction (GOAL-HF1): a randomised, double-blind, placebo-controlled, phase 1b/2a study.",
-      "reported_at": "2026-06-28T23:04:55.949741"
-    },
     "41790128": {
       "title": "Laminopathies: natural history and risk prediction of heart failure.",
       "reported_at": "2026-06-29T23:01:46.632389"
@@ -3435,6 +3415,26 @@
     "42963127": {
       "title": "Baseline gradient, valve morphology and left ventricular recovery and survival after TAVR in reduced-ejection-fraction aortic stenosis: a retrospective cohort study.",
       "reported_at": "2026-12-25T02:12:55.523179"
+    },
+    "41973801": {
+      "title": "Subclinical atrial fibrillation and the risk of heart failure: insights from ARTESiA.",
+      "reported_at": "2026-12-26T02:03:47.595435"
+    },
+    "43223496": {
+      "title": "Left Ventricular Myocardial Work in Patients with Obstructive and Non-Obstructive Hypertrophic Cardiomyopathy and Its Association with Ventricular Arrhythmias.",
+      "reported_at": "2026-12-26T02:03:47.595435"
+    },
+    "41802264": {
+      "title": "Comparative value of HFpEF scores for risk stratification in patients with unexplained dyspnoea.",
+      "reported_at": "2026-12-26T02:03:47.595435"
+    },
+    "41831305": {
+      "title": "Effects of sauna bathing on exercise capacity and muscle function in HFpEF (SAUNA-HFpEF).",
+      "reported_at": "2026-12-26T02:03:47.595435"
+    },
+    "41638893": {
+      "title": "Diagnosis and management of heritable thoracic aortic diseases.",
+      "reported_at": "2026-12-26T02:03:47.595435"
     }
   }
 }
