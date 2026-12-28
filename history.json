@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42377292": {
-      "title": "Direct Oral Anticoagulants in Primary and Secondary Prevention of Thrombotic Events: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.",
-      "reported_at": "2026-06-30T23:16:37.037550"
-    },
-    "41057252": {
-      "title": "Risk and protective factors for stroke and transient ischaemic attack in patients with atrial fibrillation: an umbrella review of meta-analyses.",
-      "reported_at": "2026-06-30T23:16:37.037550"
-    },
-    "41057248": {
-      "title": "Ventricular tachycardia ablation in ischaemic cardiomyopathy: who, when and how?",
-      "reported_at": "2026-06-30T23:16:37.037550"
-    },
-    "42041224": {
-      "title": "Pulsed Field Ablation as Initial Therapy for Persistent Atrial Fibrillation.",
-      "reported_at": "2026-06-30T23:16:37.037550"
-    },
-    "42349808": {
-      "title": "Focal pulsed field ablation of ventricular tachycardia in patients with structural heart disease: procedural characteristics, acute endpoints and early-to-midterm outcomes.",
-      "reported_at": "2026-06-30T23:16:37.037550"
-    },
     "41417623": {
       "title": "Physiology vs angiography-guided percutaneous coronary intervention in transcatheter aortic valve implantation: the FAITAVI trial.",
       "reported_at": "2026-07-01T23:18:39.136517"
@@ -3435,6 +3415,26 @@
     "42946480": {
       "title": "Integrating pregnancy as a cardiovascular stress test: long-term maternal cardiovascular risk and mechanistic insights.",
       "reported_at": "2026-12-27T01:14:55.372799"
+    },
+    "41802848": {
+      "title": "Atrial fibrillation: genetic architecture and polygenic risk prediction.",
+      "reported_at": "2026-12-28T01:57:59.039228"
+    },
+    "42206383": {
+      "title": "Event rates of patients with stable heart failure with reduced ejection fraction and newly diagnosed obstructive or central sleep apnoea.",
+      "reported_at": "2026-12-28T01:57:59.039228"
+    },
+    "42013313": {
+      "title": "Impact of multicomponent exercise training in older individuals with and without heart failure with reduced ejection fraction: the role of functional capacity and novel biomarkers.",
+      "reported_at": "2026-12-28T01:57:59.039228"
+    },
+    "42262179": {
+      "title": "Acute myocardial infarction vs acute decompensated heart failure in cardiogenic shock: a systematic review and meta-analysis of clinical phenotypes and mortality.",
+      "reported_at": "2026-12-28T01:57:59.039228"
+    },
+    "41841702": {
+      "title": "Long-term safety and performance of an implantable IVC sensor for congestion-guided management in heart failure: 12-month results from the FUTURE-HF trial portfolio.",
+      "reported_at": "2026-12-28T01:57:59.039228"
     }
   }
 }
