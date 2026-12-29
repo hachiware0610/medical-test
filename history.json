@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41417623": {
-      "title": "Physiology vs angiography-guided percutaneous coronary intervention in transcatheter aortic valve implantation: the FAITAVI trial.",
-      "reported_at": "2026-07-01T23:18:39.136517"
-    },
-    "41949519": {
-      "title": "Early Prediction of Heart Failure From Routine Cardiac CT Using Radiomic Phenotyping of Epicardial Fat.",
-      "reported_at": "2026-07-01T23:18:39.136517"
-    },
-    "41218925": {
-      "title": "Percutaneous ventricular assist devices for percutaneous coronary interventions in older patients with heart failure: a target trial emulation.",
-      "reported_at": "2026-07-01T23:18:39.136517"
-    },
-    "42383943": {
-      "title": "Ultra-Thin Sirolimus-Eluting Versus Everolimus-Eluting Stents in Diabetic Multivessel Coronary Artery Disease Patients: The TUXEDO-2 Trial.",
-      "reported_at": "2026-07-01T23:18:39.136517"
-    },
-    "42250320": {
-      "title": "Long-term prognostic value of residual lipid burden in acute myocardial infarction.",
-      "reported_at": "2026-07-01T23:18:39.136517"
-    },
     "42145088": {
       "title": "Liraglutide and Recurrent Stroke by Baseline Insulin Resistance: A Post Hoc Analysis of the LAMP Trial.",
       "reported_at": "2026-07-02T23:10:18.905550"
@@ -3435,6 +3415,26 @@
     "41841702": {
       "title": "Long-term safety and performance of an implantable IVC sensor for congestion-guided management in heart failure: 12-month results from the FUTURE-HF trial portfolio.",
       "reported_at": "2026-12-28T01:57:59.039228"
+    },
+    "43018504": {
+      "title": "Comparison of Outcomes Between Men and Women Treated With Left Atrial Appendage Closure or Oral Anticoagulation After Catheter Ablation for Atrial Fibrillation: An OPTION Subanalysis.",
+      "reported_at": "2026-12-29T04:08:51.722403"
+    },
+    "43018508": {
+      "title": "Left Atrial Appendage Closure in Atrial Fibrillation Patients With High Risk of Stroke and Bleeding: An Individual Participant Data Meta-Analysis of Randomized Trials.",
+      "reported_at": "2026-12-29T04:08:51.722403"
+    },
+    "41740597": {
+      "title": "Outcome trajectories in hospitalized heart failure with preserved ejection fraction: a machine learning cluster analysis.",
+      "reported_at": "2026-12-29T04:08:51.722403"
+    },
+    "42896534": {
+      "title": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+      "reported_at": "2026-12-29T04:08:51.722403"
+    },
+    "41823368": {
+      "title": "Heart failure patients with reduced or mildly reduced ejection fraction: baseline characteristics of the low-dose digoxin outcome DECISION trial.",
+      "reported_at": "2026-12-29T04:08:51.722403"
     }
   }
 }
