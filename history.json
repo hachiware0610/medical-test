@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42145088": {
-      "title": "Liraglutide and Recurrent Stroke by Baseline Insulin Resistance: A Post Hoc Analysis of the LAMP Trial.",
-      "reported_at": "2026-07-02T23:10:18.905550"
-    },
-    "41910382": {
-      "title": "Angiography-Based Physiology to Guide Coronary Revascularization.",
-      "reported_at": "2026-07-02T23:10:18.905550"
-    },
-    "42384546": {
-      "title": "Antihypertensive Efficacy, Safety, and Adherence After Switching From a Free Combination of Bisoprolol/Metoprolol and Amlodipine to Bisoprolol/Amlodipine FDC Tablets (5/5 mg) in Chinese Patients With Hypertension.",
-      "reported_at": "2026-07-02T23:10:18.905550"
-    },
-    "42100817": {
-      "title": "Pregnancy-Related Complications in Primary Aldosteronism: A European Survey.",
-      "reported_at": "2026-07-02T23:10:18.905550"
-    },
-    "42381204": {
-      "title": "Association of Triglyceride-Glucose Index, Triglyceride/HDL Cholesterol Ratio and Metabolic Score for Insulin Resistance With Asymptomatic Organ Damage in Previously Untreated Patients With Hypertension.",
-      "reported_at": "2026-07-02T23:10:18.905550"
-    },
     "42002187": {
       "title": "Fragmented QRS as a Predictor of In-Hospital Major Adverse Cardiovascular Events in Patients Undergoing Transcatheter Aortic Valve Implantation.",
       "reported_at": "2026-07-03T23:07:12.374196"
@@ -3435,6 +3415,18 @@
     "41823368": {
       "title": "Heart failure patients with reduced or mildly reduced ejection fraction: baseline characteristics of the low-dose digoxin outcome DECISION trial.",
       "reported_at": "2026-12-29T04:08:51.722403"
+    },
+    "43251038": {
+      "title": "Left Ventricular Thrombus After Acute Anterior Myocardial Infarction: Serial detection, Temporal Evolution and Clinical Outcomes.",
+      "reported_at": "2026-12-30T02:29:05.089111"
+    },
+    "43230671": {
+      "title": "Balloon-Expandable Versus Self-Expandable Valves for Transcatheter Treatment of Severe Aortic Stenosis in a Multicenter Cohort.",
+      "reported_at": "2026-12-30T02:29:05.089111"
+    },
+    "43231104": {
+      "title": "Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy.",
+      "reported_at": "2026-12-30T02:29:05.089111"
     }
   }
 }
