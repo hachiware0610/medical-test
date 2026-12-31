@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42002187": {
-      "title": "Fragmented QRS as a Predictor of In-Hospital Major Adverse Cardiovascular Events in Patients Undergoing Transcatheter Aortic Valve Implantation.",
-      "reported_at": "2026-07-03T23:07:12.374196"
-    },
-    "42396786": {
-      "title": "Prognostic Value of the Meta-Analysis Global Group in Chronic Heart Failure Risk Score in Patients Undergoing Mitral Valve Transcatheter Edge-to-Edge Repair.",
-      "reported_at": "2026-07-03T23:07:12.374196"
-    },
-    "41997472": {
-      "title": "Clinical Significance of Extreme Left Atrial Enlargement in Atrial Functional Mitral Regurgitation.",
-      "reported_at": "2026-07-03T23:07:12.374196"
-    },
-    "41999845": {
-      "title": "Screening of Atrial Fibrillation/Arrhythmia Events in Patients With Abnormal ECHOcardiographic Parameters: The Randomized, Prospective SAFE-ECHO Study Design and Rationale.",
-      "reported_at": "2026-07-03T23:07:12.374196"
-    },
-    "42362006": {
-      "title": "Balloon-expandable versus Self-expanding Valves in Patients with Small Aortic Annuli Undergoing Transcatheter Aortic Valve Replacement.",
-      "reported_at": "2026-07-03T23:07:12.374196"
-    },
     "42396815": {
       "title": "Clinical Course and Predictors of Heart Failure in Asymptomatic Obstructive Hypertrophic Cardiomyopathy.",
       "reported_at": "2026-07-04T22:59:49.676163"
@@ -3427,6 +3407,26 @@
     "43231104": {
       "title": "Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy.",
       "reported_at": "2026-12-30T02:29:05.089111"
+    },
+    "43256639": {
+      "title": "Early Intensive Blood Pressure Lowering in Intracerebral Hemorrhage by Hypertension History.",
+      "reported_at": "2026-12-31T02:14:41.285460"
+    },
+    "43243169": {
+      "title": "Finerenone Versus Spironolactone in Heart Failure With Preserved Ejection Fraction, Chronic Kidney Disease, and Type 2 Diabetes: A Real-World Comparison.",
+      "reported_at": "2026-12-31T02:14:41.285460"
+    },
+    "43252422": {
+      "title": "HyperPATH Cohort: A Novel Mechanistically Phenotyped Human Cohort for Cardiometabolic Research.",
+      "reported_at": "2026-12-31T02:14:41.285460"
+    },
+    "43241103": {
+      "title": "Steatotic liver disease and clinical expression of hypertrophic cardiomyopathy: findings from a nationwide cohort and Mendelian randomisation analyses.",
+      "reported_at": "2026-12-31T02:14:41.285460"
+    },
+    "43241102": {
+      "title": "Sex-specific patterns in cardiac morphology across the glycaemic spectrum: a cross-sectional cardiovascular magnetic resonance study in the UK Biobank.",
+      "reported_at": "2026-12-31T02:14:41.285460"
     }
   }
 }
