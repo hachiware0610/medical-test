@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42396815": {
-      "title": "Clinical Course and Predictors of Heart Failure in Asymptomatic Obstructive Hypertrophic Cardiomyopathy.",
-      "reported_at": "2026-07-04T22:59:49.676163"
-    },
-    "42396819": {
-      "title": "Graded Associations Between Left Ventricular Ejection Fraction Improvement and Cardiorenal Outcomes in Heart Failure With Improved Ejection Fraction.",
-      "reported_at": "2026-07-04T22:59:49.676163"
-    },
-    "42396784": {
-      "title": "Diagnostic and Prognostic Utility of Mitral Annular Plane Systolic Excursion: A Systematic Review and Meta-Analysis.",
-      "reported_at": "2026-07-04T22:59:49.676163"
-    },
-    "42396767": {
-      "title": "Prenatal Predictors of Fetal and Neonatal Death in Truncus Arteriosus: A Fetal Heart Society Research Collaborative Study.",
-      "reported_at": "2026-07-04T22:59:49.676163"
-    },
-    "42396797": {
-      "title": "Central Systolic Blood Pressure and Left Ventricular Mass: Findings From the International 24-Hour Aortic Blood Pressure Consortium.",
-      "reported_at": "2026-07-04T22:59:49.676163"
-    },
     "42396805": {
       "title": "Association Between Stress Hyperglycemia Ratio and Cardiovascular Outcomes in Patients Who Underwent Complex Percutaneous Coronary Intervention According to Different Glycemic Status.",
       "reported_at": "2026-07-05T23:03:44.077520"
@@ -3427,6 +3407,14 @@
     "43241102": {
       "title": "Sex-specific patterns in cardiac morphology across the glycaemic spectrum: a cross-sectional cardiovascular magnetic resonance study in the UK Biobank.",
       "reported_at": "2026-12-31T02:14:41.285460"
+    },
+    "43251122": {
+      "title": "Prognostic Implications of Concomitant Mitral Regurgitation in Patients Undergoing Tricuspid TEER: Results From EuroTR.",
+      "reported_at": "2027-01-01T02:29:41.521164"
+    },
+    "43142943": {
+      "title": "Aortic stenosis in familial hypercholesterolemia: A meta-analysis.",
+      "reported_at": "2027-01-01T02:29:41.521164"
     }
   }
 }
