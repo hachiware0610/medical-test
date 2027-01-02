@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42396805": {
-      "title": "Association Between Stress Hyperglycemia Ratio and Cardiovascular Outcomes in Patients Who Underwent Complex Percutaneous Coronary Intervention According to Different Glycemic Status.",
-      "reported_at": "2026-07-05T23:03:44.077520"
-    },
-    "41721795": {
-      "title": "Pelacarsen and lipoprotein(a) apheresis in secondary prevention: the Lp(a)FRONTIERS APHERESIS trial.",
-      "reported_at": "2026-07-05T23:03:44.077520"
-    },
-    "42397084": {
-      "title": "Prevention of Heart Failure in Women: An Expert Consensus Statement on Sex-Specific Risk Factors.",
-      "reported_at": "2026-07-05T23:03:44.077520"
-    },
-    "42396802": {
-      "title": "Long-Term Effect of Intensive Education in Patients With First-Ever Ischemic Stroke.",
-      "reported_at": "2026-07-05T23:03:44.077520"
-    },
-    "41924888": {
-      "title": "Current Management of Cerebral Venous Thrombosis.",
-      "reported_at": "2026-07-05T23:03:44.077520"
-    },
     "42201288": {
       "title": "Risk-Based Nurse-Managed Personalized Heart Failure Interventions: The ALLEVIATE-HF Trial.",
       "reported_at": "2026-07-06T23:10:06.990693"
@@ -3415,6 +3395,14 @@
     "43142943": {
       "title": "Aortic stenosis in familial hypercholesterolemia: A meta-analysis.",
       "reported_at": "2027-01-01T02:29:41.521164"
+    },
+    "43258103": {
+      "title": "Pericarditis.",
+      "reported_at": "2027-01-02T02:27:32.406724"
+    },
+    "43256678": {
+      "title": "Recombinant Factor VIIa in Participants With a Spot Sign on CT Angiography: A Prespecified Analysis of the FASTEST Trial.",
+      "reported_at": "2027-01-02T02:27:32.406724"
     }
   }
 }
